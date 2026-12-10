@@ -673,6 +673,18 @@ a {
   margin-bottom: 36px;
 }
 
+/* Shadow Eclipse ships at 1152×648. The slot embed stays 16/10. */
+.video.playable.playable-1152 {
+  max-width: min(1152px, 100%);
+  aspect-ratio: 1152 / 648;
+  min-height: 0;
+}
+
+/* Hide the game until the isolation reload, so the Godot error does not flash. */
+html.isolating .video.playable.playable-1152 {
+  visibility: hidden;
+}
+
 .play-actions {
   margin: 0;
 }
