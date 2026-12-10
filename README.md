@@ -6,12 +6,12 @@ Static copy of the [Wix portfolio](https://fragkasnikolaos.wixsite.com/website),
 
 - Home, with the project list and contact links
 - MSc Courseworks (OpenGL and the physics engine)
-- Team Projects (El Bloob)
+- Team Projects (Shadow Eclipse and El Bloob)
 - Dissertation (Vindolanda Mystery)
 - Personal Projects
 - CV, including the downloadable PDF
 
-Videos stay embedded from YouTube and Vimeo. Images, the CV, and the score-system PDF are stored in this repository.
+Videos stay embedded from YouTube and Vimeo. Shadow Eclipse is the playable itch.io build (1152×648), not the small itch title card. `teamproject/coi-serviceworker.js` marks that page cross-origin isolated so the Godot build can use SharedArrayBuffer inside the embed. The El Bloob Vimeo iframe is `credentialless` so it still loads on that page. Images, the CV, and the score-system PDF are stored in this repository.
 
 ## Publish on GitHub Pages
 
